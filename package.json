@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",
-    "build:static": "next build && next export -o out",
+    "build:static": "next build",
     "lint": "next lint",
     "format": "prettier --write .",
     "generate-icons": "node scripts/generate-icons-simple.js"
